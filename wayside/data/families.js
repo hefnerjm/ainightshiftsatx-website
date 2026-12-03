@@ -14,7 +14,9 @@
 window.RIVER_DATA = {
   sample: true,            // set to false once real data is in — hides the SAMPLE banner
   updated: "2026-12-03",   // shown in the footer
-  contact: "fosteradopt@waysidechapel.example", // who to talk to about helping
+  // Footer line after "Want to help a family?". Use a ministry address, not a
+  // personal one: this repo is public on GitHub.
+  contact: "Talk with a ROOTS ministry leader.",
 
   // "Capacity signal" thresholds: how many AVAILABLE trained families
   // a stream should keep in reserve before we flag "recruit more".
