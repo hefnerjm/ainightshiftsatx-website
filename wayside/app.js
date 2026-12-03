@@ -1,4 +1,4 @@
-/* The River — renders data/families.js. All counts are derived; nothing is hardcoded. */
+/* ROOTS capacity board — renders data/families.js. All counts are derived; nothing is hardcoded. */
 (function () {
   "use strict";
   const D = window.RIVER_DATA;

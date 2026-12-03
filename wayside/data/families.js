@@ -1,5 +1,5 @@
 /*
- * Wayside Chapel — Foster & Adopt Ministry radiator data
+ * Wayside Chapel — ROOTS Ministry radiator data
  * -------------------------------------------------------
  * This is the ONLY file you edit to update the board.
  *

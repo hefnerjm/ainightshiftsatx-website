@@ -1,6 +1,6 @@
-# The River — Wayside Foster & Adopt capacity board
+# ROOTS Ministry — Wayside Chapel capacity board
 
-A one-screen information radiator for Wayside Chapel's Foster & Adopt Ministry,
+A one-screen information radiator for Wayside Chapel's ROOTS Ministry (Reaching Orphans and Others Through Support),
 built on the South Texas Alliance for Orphans "river" model:
 
 | Column | Stream | Shows |
