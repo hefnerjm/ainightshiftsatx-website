@@ -1,0 +1,7 @@
+# Cloudflare Pages serves the repo root, so keep repo docs/config off the public site.
+/CLAUDE.md          /  301
+/README.md          /  301
+/wrangler.toml      /  301
+/.gitignore         /  301
+/.assetsignore      /  301
+/wayside/README.md  /wayside/  301
