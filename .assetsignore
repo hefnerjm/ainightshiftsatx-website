@@ -1,0 +1,22 @@
+# Files Cloudflare must NOT publish from this folder (gitignore syntax).
+# The [assets] directory in wrangler.toml is the repo root, so anything not
+# listed here is publicly downloadable from ainightshiftsatx.com.
+
+# Repo / tooling
+.git
+.gitignore
+.assetsignore
+.wrangler
+.DS_Store
+node_modules
+wrangler.toml
+
+# Docs and notes (CLAUDE.md describes access controls; READMEs at any depth)
+CLAUDE.md
+README.md
+
+# Server-side source
+functions
+
+# Local-only client work (NDAs, contracts) — never deploy
+Client Details
