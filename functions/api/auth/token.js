@@ -9,7 +9,16 @@
 // read-only PAT, set it as GITHUB_TOKEN_READONLY in Pages env vars, and
 // switch the env lookup below.
 
+import { CANONICAL_HOST } from "../../_middleware.js";
+
 export const onRequestGet = (ctx) => {
+  // Defense-in-depth (the middleware already redirects other hosts): only
+  // answer on the Access-protected domain, and only when Access has
+  // attached its signed assertion to the request.
+  const host = new URL(ctx.request.url).hostname;
+  if (host !== CANONICAL_HOST || !ctx.request.headers.get("Cf-Access-Jwt-Assertion")) {
+    return json(403, { error: "Forbidden" });
+  }
   const token = ctx.env.GITHUB_TOKEN_READONLY || ctx.env.GITHUB_TOKEN;
   if (!token) {
     return json(500, { error: "GITHUB_TOKEN not configured in Pages env vars" });
