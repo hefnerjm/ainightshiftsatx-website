@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The River — Wayside Foster &amp; Adopt</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="At-a-glance capacity board for Wayside Chapel's Foster & Adopt Ministry: prevention, foster care, and Don't Go Alone mentoring.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="sample-banner" class="sample-banner" hidden>Sample data — every family shown is fictional. Edit <code>data/families.js</code> to go live.</div>
+
+  <header class="top">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40"><path d="M2 14c6-5 12 5 18 0s12-5 18 0M2 22c6-5 12 5 18 0s12-5 18 0M2 30c6-5 12 5 18 0s12-5 18 0" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+      </div>
+      <div>
+        <div class="brand-eyebrow">Wayside Chapel · Foster &amp; Adopt Ministry</div>
+        <h1>The River <span>— where our families are standing today</span></h1>
+      </div>
+    </div>
+    <dl class="totals" id="totals"></dl>
+    <div class="clock" aria-live="off"><div id="clock-time"></div><div id="clock-date"></div></div>
+  </header>
+
+  <div class="river" aria-hidden="true">
+    <svg viewBox="0 0 1200 40" preserveAspectRatio="none">
+      <defs>
+        <linearGradient id="rg" x1="0" x2="1">
+          <stop offset="0" stop-color="var(--apn)"/>
+          <stop offset=".5" stop-color="var(--foster)"/>
+          <stop offset="1" stop-color="var(--dga)"/>
+        </linearGradient>
+      </defs>
+      <path class="wave w1" d="M0 20 Q 75 6 150 20 T 300 20 T 450 20 T 600 20 T 750 20 T 900 20 T 1050 20 T 1200 20 T 1350 20 T 1500 20" stroke="url(#rg)"/>
+      <path class="wave w2" d="M0 26 Q 75 14 150 26 T 300 26 T 450 26 T 600 26 T 750 26 T 900 26 T 1050 26 T 1200 26 T 1350 26 T 1500 26" stroke="url(#rg)"/>
+    </svg>
+    <div class="river-labels"><span>Upstream</span><span>In the river</span><span>Downstream</span></div>
+  </div>
+
+  <main class="columns">
+    <section class="col" id="col-apn" style="--accent: var(--apn)" aria-labelledby="h-apn"></section>
+    <section class="col" id="col-foster" style="--accent: var(--foster)" aria-labelledby="h-foster"></section>
+    <section class="col" id="col-dga" style="--accent: var(--dga)" aria-labelledby="h-dga"></section>
+  </main>
+
+  <footer class="foot">
+    <span id="foot-updated"></span>
+    <span id="foot-contact"></span>
+    <span class="foot-tag">A partner of the South Texas Alliance for Orphans</span>
+  </footer>
+
+  <script src="data/families.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
